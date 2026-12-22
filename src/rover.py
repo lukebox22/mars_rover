@@ -4,7 +4,7 @@ class Rover:
         self.y = y
         self.heading = heading
 
-    def position(self):
+    def get_position(self):
         return self.x, self.y
 
     def get_heading(self):
